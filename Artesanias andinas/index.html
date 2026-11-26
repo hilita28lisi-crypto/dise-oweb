@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raíces Andinas | Artesanías del Ecuador</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+<header>
+    <div class="logo">RAÍCES ANDINAS</div>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#pedido">Pedidos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+
+<!-- INICIO -->
+<section class="hero" id="inicio">
+     <img src="oww.jpg" alt="Ponchos tejidos artesanales">
+
+    <div class="hero-contenido">
+
+        <h1>Artesanías Andinas del Ecuador</h1>
+
+        <p>
+            Tradición, cultura e identidad ecuatoriana
+            elaboradas con las manos de nuestros artesanos.
+        </p>
+
+        <a href="#catalogo" class="boton">
+            CONOCE NUESTROS PRODUCTOS
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- NOSOTROS -->
+<section class="seccion nosotros" id="nosotros">
+
+    <h2>Sobre nuestro emprendimiento</h2>
+
+    <p class="descripcion">
+        Raíces Andinas es un emprendimiento ecuatoriano
+        dedicado a la elaboración y comercialización
+        de artesanías tradicionales del Ecuador.
+
+        Nuestros productos representan la creatividad,
+        identidad y riqueza cultural de los pueblos
+        andinos. Cada pieza conserva el valor del
+        trabajo artesanal y nuestras tradiciones.
+    </p>
+
+    <div class="valores">
+
+        <div class="valor">
+            <h3>Nuestra misión</h3>
+            <p>
+                Elaborar y comercializar artesanías
+                ecuatorianas de calidad, promoviendo
+                la cultura, las tradiciones y el talento
+                de nuestros artesanos.
+            </p>
+        </div>
+
+        <div class="valor">
+            <h3>Nuestra visión</h3>
+            <p>
+                Ser un emprendimiento reconocido
+                a nivel nacional e internacional por
+                ofrecer artesanías auténticas que
+                representen la identidad ecuatoriana.
+            </p>
+        </div>
+
+        <div class="valor">
+            <h3>Nuestros valores</h3>
+            <p>
+                Identidad cultural, creatividad,
+                responsabilidad, calidad, tradición
+                y compromiso con el trabajo artesanal.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CATÁLOGO -->
+<section class="seccion catalogo" id="catalogo">
+
+    <h2>Nuestro catálogo artesanal</h2>
+
+    <p class="subtitulo">
+        Descubre nuestras artesanías elaboradas
+        con tradición y creatividad ecuatoriana.
+    </p>
+
+    <div class="productos">
+
+        <!-- PONCHOS -->
+        <article class="producto">
+
+            <div class="espacio-imagen">
+                <!-- AQUÍ COLOCA LA FOTO DEL PONCHO -->
+                <img src="ponchos.jpg" alt="Ponchos tejidos artesanales">
+            </div>
+
+            <div class="producto-info">
+
+                <h3>Ponchos Tejidos</h3>
+
+                <p>
+                    Ponchos inspirados en la vestimenta
+                    tradicional de los pueblos andinos,
+                    con colores y diseños culturales.
+                </p>
+
+                <span class="precio">$35.00</span>
+
+                <button onclick="agregarPedido('Ponchos Tejidos', 35)">
+                    Solicitar producto
+                </button>
+
+            </div>
+        </article>
+
+
+        <!-- MÁSCARAS DE TIGUA -->
+        <article class="producto">
+
+            <div class="espacio-imagen">
+                <!-- AQUÍ COLOCA LA FOTO DE LA MÁSCARA -->
+                <img src="Máscaras de Tigua.jpg" alt="Máscaras de Tigua">
+            </div>
+
+            <div class="producto-info">
+
+                <h3>Máscaras de Tigua</h3>
+
+                <p>
+                    Máscaras decorativas inspiradas en
+                    el arte popular de Tigua, con
+                    representaciones de animales,
+                    naturaleza y cultura andina.
+                </p>
+
+                <span class="precio">$18.00</span>
+
+                <button onclick="agregarPedido('Máscaras de Tigua', 28)">
+                    Solicitar producto
+                </button>
+
+            </div>
+        </article>
+
+
+        <!-- SOMBREROS -->
+        <article class="producto">
+
+            <div class="espacio-imagen">
+                <!-- AQUÍ COLOCA LA FOTO DEL SOMBRERO -->
+                <img src="Sombreros de paja toquilla.jpg" alt="Sombreros de paja toquilla">
+            </div>
+
+            <div class="producto-info">
+
+                <h3>Sombreros de Paja Toquilla</h3>
+
+                <p>
+                    Sombreros tejidos artesanalmente
+                    con paja toquilla ecuatoriana,
+                    reconocidos por su calidad y
+                    tradición cultural.
+                </p>
+
+                <span class="precio">$35.00</span>
+
+                <button onclick="agregarPedido('Sombreros de Paja Toquilla', 45)">
+                    Solicitar producto
+                </button>
+
+            </div>
+        </article>
+
+
+        <!-- FIGURAS DE MADERA -->
+        <article class="producto">
+
+            <div class="espacio-imagen">
+                <!-- AQUÍ COLOCA LA FOTO DE LA FIGURA -->
+                <img src="madera.jpg" alt="Figuras de madera">
+            </div>
+
+            <div class="producto-info">
+
+                <h3>Figuras de Madera</h3>
+
+                <p>
+                    Figuras talladas a mano con detalles
+                    decorativos inspirados en animales,
+                    personajes y símbolos de la cultura
+                    ecuatoriana.
+                </p>
+
+                <span class="precio">$12.00</span>
+
+                <button onclick="agregarPedido('Figuras de Madera', 22)">
+                    Solicitar producto
+                </button>
+
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- PEDIDOS -->
+<section class="seccion pedido" id="pedido">
+
+    <h2>Realiza tu pedido</h2>
+
+    <p>
+        Completa tus datos y envíanos tu pedido
+        o consulta directamente por WhatsApp.
+    </p>
+
+    <form id="formPedido">
+
+        <input
+            type="text"
+            id="nombre"
+            placeholder="Nombre completo"
+            required>
+
+        <input
+            type="tel"
+            id="telefono"
+            placeholder="Número de teléfono"
+            required>
+
+        <input
+            type="email"
+            id="correo"
+            placeholder="Correo electrónico">
+
+        <textarea
+            id="mensaje"
+            placeholder="Escribe tu pedido o consulta..."
+            required></textarea>
+
+        <button type="submit">
+            ENVIAR PEDIDO POR WHATSAPP
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- CONTACTO -->
+<section class="seccion contacto" id="contacto">
+
+    <h2>Contáctanos</h2>
+
+    <p>
+        Estamos listos para atender tus pedidos
+        y consultas.
+    </p>
+
+    <div class="datos-contacto">
+
+        <p>WhatsApp: 0969820925</p>
+
+        <p>Correo: raicesandinas@gmail.com</p>
+
+        <p>Ubicación: Ambato, Ecuador, junto al Paseo Shopping</p>
+
+        <p>Horario: Lunes a sábado, 09:00 a 18:00</p>
+
+    </div>
+
+    <a
+        class="boton"
+        href="https://wa.me/593969820925"
+        target="_blank">
+        CONTACTAR POR WHATSAPP
+    </a>
+
+    
+
+    </div>
+
+</section>
+
+
+<!-- PIE DE PÁGINA -->
+<footer>
+
+    <h3>RAÍCES ANDINAS</h3>
+
+    <p>
+        Artesanías del Ecuador.
+        Cultura, tradición e identidad.
+    </p>
+
+    <p>
+        © 2026 Raíces Andinas.
+        Todos los derechos reservados.
+    </p>
+
+</footer>
+
+<script src="pedidos.js"></script>
+
+</body>
+</html>
+
+
